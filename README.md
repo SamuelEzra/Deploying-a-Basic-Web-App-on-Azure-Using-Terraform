@@ -1,4 +1,4 @@
-# Terraform Azure Web Server
+# Building an Azure Web Server Using Terraform Modules
 
 A Terraform project that provisions a basic web server on **Microsoft Azure** as part of the **HUG Lagos/Ibadan Terraform Challenge**.
 
