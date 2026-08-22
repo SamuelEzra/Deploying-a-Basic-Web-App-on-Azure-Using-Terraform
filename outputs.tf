@@ -1,7 +1,7 @@
 output "webserver_ip" {
-  value = module.compute.public_ip
+  value = azurerm_public_ip.public_ip.ip_address
 }
 
 output "webserver_url" {
-  value = "http://${module.compute.public_ip}"
+  value = "http://${azurerm_public_ip.public_ip.ip_address}"
 }
